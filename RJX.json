@@ -1,0 +1,26 @@
+{
+    "bank_details_raw": {
+        "ADDRESS": "SHOP NO 29A 29B 29 28 AND 27 SHREE KUNJ BIHARI COMPLEX BLOCK F SECTOR ALPHA 02 GREATER NOIDA",
+        "BANK": "Axis Bank",
+        "BANKCODE": "UTIB",
+        "BRANCH": "GREATER NOIDA ALPHA II",
+        "CENTRE": "NOIDA",
+        "CITY": "GAUTAM BUDH NAGAR",
+        "CONTACT": "+916283382949",
+        "DISTRICT": "NOIDA",
+        "IFSC": "UTIB0005181",
+        "IMPS": true,
+        "ISO3166": "IN-UP",
+        "MICR": null,
+        "NEFT": true,
+        "RTGS": true,
+        "STATE": "UTTAR PRADESH",
+        "SWIFT": null,
+        "UPI": true
+    },
+    "vpa_details": {
+        "ifsc": "UTIB0005181",
+        "name": "SOURIN SHIKARI",
+        "vpa": "vs6176696@okaxis"
+    }
+}
